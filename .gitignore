@@ -1,0 +1,16 @@
+# Sanal ortam
+venv/
+.venv/
+
+# macOS
+.DS_Store
+
+# Jupyter / Python
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Ham veri (boyutu büyük)
+*.IMG
+*.img
+*.tif

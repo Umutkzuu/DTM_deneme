@@ -1,0 +1,10 @@
+numpy
+pandas
+matplotlib
+seaborn
+rasterio
+scikit-learn
+torch
+pennylane
+jupyter
+ipykernel
